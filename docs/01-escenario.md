@@ -1,4 +1,4 @@
-# Fase 1 — Comprender el problema (Integrante 1)
+# Fase 1 — Comprender el problema (Allison Reyes)
 
 ## 1. Escenario empresarial
 **Empresa:** *Distrisur Ltda.*, una PyME de distribución y ferretería con **20 computadores** repartidos en **3 sucursales** (bodegas y puntos de venta).  

@@ -9,10 +9,10 @@
 
 | Integrante | Rol / Fase asignada | Entregable en el repo | Tiempo en video (Total ~7 min) |
 | :--- | :--- | :--- | :--- |
-| **Integrante 1** *(Nombre)* | **Fase 1:** Escenario, problema, restricciones y supuestos | [`docs/01-escenario.md`](docs/01-escenario.md) | ~1:30 min |
-| **Integrante 2** *(Nombre)* | **Fase 2:** Comparativa (Cloud vs. Local LAN vs. MDM/Ansible) y decisión inicial | [`docs/02-comparativa.md`](docs/02-comparativa.md) | ~1:45 min |
-| **Integrante 3** *(Nombre)* | **Fase 3:** PoC, experimentos (offline, reanudación HTTP Range, corrupción) y evidencias | [`docs/03-experimentos.md`](docs/03-experimentos.md) y [`poc/`](poc/) | ~2:30 min |
-| **Integrante 4** *(Nombre)* | **Fase 4:** Limitaciones encontradas, reconsideración y decisión final | [`docs/04-decision-final.md`](docs/04-decision-final.md) | ~1:30 min |
+| **Allison Reyes** | **Fase 1:** Escenario, problema, restricciones y supuestos | [`docs/01-escenario.md`](docs/01-escenario.md) | 1:30 min |
+| **Gino Bermúdez** | **Fase 2:** Comparativa (Cloud vs. Local LAN vs. MDM/Ansible) y decisión inicial | [`docs/02-comparativa.md`](docs/02-comparativa.md) | 1:45 min |
+| **Yandris Rivera** | **Fase 3:** PoC, experimentos (offline, reanudación HTTP Range, corrupción) y evidencias | [`docs/03-experimentos.md`](docs/03-experimentos.md) y [`poc/`](poc/) | 2:30 min |
+| **Andy Alejando** | **Fase 4:** Limitaciones encontradas, reconsideración y decisión final | [`docs/04-decision-final.md`](docs/04-decision-final.md) | 1:30 min |
 
 Ver guion detallado del video en [`docs/guion-video-4-integrantes.md`](docs/guion-video-4-integrantes.md).
 
@@ -28,6 +28,8 @@ sdcc-distribucion-software/
 │   ├── 02-comparativa.md              # Fase 2: Comparativa de 3 alternativas y decisión inicial
 │   ├── 03-experimentos.md             # Fase 3: Diseño de experimentos, resultados y limitaciones
 │   ├── 04-decision-final.md           # Fase 4: Reconsideración y decisión final
+│   ├── diagramas/
+│   │   └── arquitectura.md            # Diagramas Mermaid (PoC LAN, HTTP 206, Híbrido)
 │   └── guion-video-4-integrantes.md   # Guion cronometrado (5–8 min) para los 4 integrantes
 ├── poc/
 │   ├── server/                        # Servidor local LAN con soporte HTTP Range (206 Partial Content)
@@ -43,10 +45,10 @@ sdcc-distribucion-software/
 **Asunto:** Grupo XX — Distribución y actualización de software
 
 **Integrantes:**
-- Integrante 1 — *(Nombre y apellido)*
-- Integrante 2 — *(Nombre y apellido)*
-- Integrante 3 — *(Nombre y apellido)*
-- Integrante 4 — *(Nombre y apellido)*
+- Allison Reyes
+- Gino Bermúdez
+- Yandris Rivera
+- Andy Alejando
 
 ### 1. Escenario empresarial
 Una PyME de distribución con 20 equipos repartidos en 3 sucursales utiliza una aplicación interna de inventario y facturación. Las sucursales tienen conexiones a internet inestables o restringidas, no cuentan con personal de TI presencial y los usuarios suelen cerrar el equipo o la aplicación de actualización antes de que termine. Se requiere distribuir e instalar actualizaciones sin depender de tiendas de aplicaciones, visitas con USB ni internet permanente. *(Detalle completo en `docs/01-escenario.md`)*.

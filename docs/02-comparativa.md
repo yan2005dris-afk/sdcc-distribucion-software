@@ -1,4 +1,4 @@
-# Fase 2 — Evaluar alternativas (Integrante 2)
+# Fase 2 — Evaluar alternativas (Gino Bermúdez)
 
 ## 1. Alternativas propuestas
 

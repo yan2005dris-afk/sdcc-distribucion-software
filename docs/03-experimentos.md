@@ -1,4 +1,4 @@
-# Fase 3 — Experimentar y comprobar (Integrante 3)
+# Fase 3 — Experimentar y comprobar (Yandris Rivera)
 
 ## 1. Diseño de la Prueba de Concepto (PoC)
 Para validar las hipótesis sin construir una aplicación completa, se implementó una PoC reproducible en [`poc/`](../poc/):

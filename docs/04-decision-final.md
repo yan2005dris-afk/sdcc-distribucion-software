@@ -1,4 +1,4 @@
-# Fase 4 — Reconsiderar las decisiones (Integrante 4)
+# Fase 4 — Reconsiderar las decisiones (Andy Alejando)
 
 ## 1. Análisis de resultados
 Los experimentos confirmaron que la **Alternativa B (Servidor Local LAN + Agente Pull reanudable)** cumple con las restricciones críticas del escenario:
