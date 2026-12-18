@@ -1,0 +1,15 @@
+[CLIENT] Version instalada actualmente: 1.2.0
+[CLIENT] Consultando manifiesto en http://127.0.0.1:18083/manifest.json
+[CLIENT] Nueva version disponible: 1.3.0 (actual: 1.2.0)
+[CLIENT] Iniciando descarga nueva desde http://127.0.0.1:18083/packages/app-v1.3.0.bin (1048576 bytes)
+[CLIENT] Respuesta del servidor: HTTP 200
+[CLIENT] Progreso: 131072/1048576 bytes (12%)
+[CLIENT] Progreso: 360448/1048576 bytes (34%)
+[CLIENT] Progreso: 589824/1048576 bytes (56%)
+[CLIENT] Progreso: 819200/1048576 bytes (78%)
+[CLIENT] Progreso: 1048576/1048576 bytes (100%)
+[CLIENT] Verificando integridad SHA-256...
+[CLIENT] ERROR DE INTEGRIDAD: esperado=40fa2f6d5b81f6da... obtenido=442a9d758a5778f2...
+[CLIENT] Abortando instalacion y eliminando paquete corrupto.
+[CLIENT] Version instalada permanece intacta: 1.2.0
+[TEST] Codigo de salida esperado (2 = rechazo por integridad): 2

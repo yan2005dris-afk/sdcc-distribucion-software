@@ -1,0 +1,14 @@
+[CLIENT] Version instalada actualmente: 1.0.0
+[CLIENT] Consultando manifiesto en http://127.0.0.1:18081/manifest.json
+[CLIENT] Nueva version disponible: 1.1.0 (actual: 1.0.0)
+[CLIENT] Iniciando descarga nueva desde http://127.0.0.1:18081/packages/app-v1.1.0.bin (2097152 bytes)
+[CLIENT] Respuesta del servidor: HTTP 200
+[CLIENT] Progreso: 229376/2097152 bytes (10%)
+[CLIENT] Progreso: 655360/2097152 bytes (31%)
+[CLIENT] Progreso: 1081344/2097152 bytes (51%)
+[CLIENT] Progreso: 1507328/2097152 bytes (71%)
+[CLIENT] Progreso: 1933312/2097152 bytes (92%)
+[CLIENT] Progreso: 2097152/2097152 bytes (100%)
+[CLIENT] Verificando integridad SHA-256...
+[CLIENT] SHA-256 valido (45e9392768b82dcb...). Aplicando actualizacion...
+[CLIENT] Actualizacion completada exitosamente a v1.1.0.

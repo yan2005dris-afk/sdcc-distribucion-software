@@ -1,0 +1,27 @@
+--- Ejecucion 1 (se interrumpe abruptamente a los 1.5s) ---
+[CLIENT] Version instalada actualmente: 1.1.0
+[CLIENT] Consultando manifiesto en http://127.0.0.1:18082/manifest.json
+[CLIENT] Nueva version disponible: 1.2.0 (actual: 1.1.0)
+[CLIENT] Iniciando descarga nueva desde http://127.0.0.1:18082/packages/app-v1.2.0.bin (2097152 bytes)
+[CLIENT] Respuesta del servidor: HTTP 200
+[CLIENT] Progreso: 229376/2097152 bytes (10%)
+[CLIENT] Progreso: 655360/2097152 bytes (31%)
+[TEST] Simulando cierre abrupto del actualizador (SIGTERM)...
+[TEST] Archivo .part conservado en disco:
+total 736K
+-rw-r--r--. 1 yan2005dris-afk yan2005dris-afk 736K dic 18 01:50 app-v1.2.0.bin.part
+
+--- Ejecucion 2 (el usuario vuelve a abrir el actualizador y reanuda) ---
+[CLIENT] Version instalada actualmente: 1.1.0
+[CLIENT] Consultando manifiesto en http://127.0.0.1:18082/manifest.json
+[CLIENT] Nueva version disponible: 1.2.0 (actual: 1.1.0)
+[CLIENT] Progreso previo detectado: 753664/2097152 bytes (35.9%). Enviando Range: bytes=753664-
+[CLIENT] Respuesta del servidor: HTTP 206
+[CLIENT] Progreso: 786432/2097152 bytes (37%)
+[CLIENT] Progreso: 1212416/2097152 bytes (57%)
+[CLIENT] Progreso: 1638400/2097152 bytes (78%)
+[CLIENT] Progreso: 2064384/2097152 bytes (98%)
+[CLIENT] Progreso: 2097152/2097152 bytes (100%)
+[CLIENT] Verificando integridad SHA-256...
+[CLIENT] SHA-256 valido (f7440f0fa50f23c8...). Aplicando actualizacion...
+[CLIENT] Actualizacion completada exitosamente a v1.2.0.
